@@ -42,7 +42,7 @@ cell.addEventListener("click", () => {
         cell.classList.add("end");
         selectingEnd = false; // next click sets start
     }
-    drawEdges();
+    // drawEdges();
     showDirections();
 });
 
