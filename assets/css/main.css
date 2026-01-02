@@ -1,0 +1,64 @@
+*{
+    margin: 0;padding: 0;box-sizing: border-box;
+}
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(5, 60px);
+  grid-template-rows: repeat(5, 60px);
+  gap: 5px;
+  margin: 20px;
+}
+
+.cell {
+  border: 2px solid #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  background-color: #eee;
+  width: 60px;
+  height: 60px;
+  position: relative;
+}
+.cell.start {
+    background-color: #4caf50; /* green */
+    color: white;
+}
+
+.cell.end {
+    background-color: #f44336; /* red */
+    color: white;
+}
+.cell.start {
+    background-color: #4caf50;
+    color: white;
+}
+
+.cell.end {
+    background-color: #f44336;
+    color: white;
+}
+
+.line {
+    position: absolute;
+    height: 3px;
+    background-color: #333;
+    transform-origin: 0 0;
+}
+
+.line.path {
+    background-color: #2196f3; /* path highlight color */
+}
+
+.cell.monster::after {
+  content: "👾";
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  font-size: 14px;
+}
+.line {
+    position: absolute;
+    background-color: #333; /* line color */
+    z-index: 0;
+}
